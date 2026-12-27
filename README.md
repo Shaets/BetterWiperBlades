@@ -1,6 +1,6 @@
 # BetterWiperBlades
 
-**Every car drives like its wiper blades are ten years old. This fixes that.**
+**Every car in GTA VI drives like its wiper blades are ten years old. This fixes that.**
 
 BetterWiperBlades adds a slider for the streaks your wipers leave on the windshield, so you can see the road in first person when it rains. Turn them down, turn them off, or leave them as the game made them.
 
@@ -16,7 +16,7 @@ BetterWiperBlades adds a slider for the streaks your wipers leave on the windshi
 
 ## Requirements
 
-- Tested on Vodka-Continued
+- GTA VI on PC through **VODKA Continued**
 - [Kerosene](https://github.com/ACDevkit/Kerosene) for the in-game slider (optional: without it, use the `.ini` file)
 
 Tested with game version 1.0.2.1, VODKA Continued 1.1.2 Beta 3, Kerosene 0.15.0-alpha and a Radeon RX 9070 XT, in single-player. Other versions and launchers haven't been tested.
@@ -87,7 +87,7 @@ With that Zig version, you should get the same DLL as the release, byte for byte
 
 ## License and credits
 
-BetterWiperBlades is open source under the [MIT License](LICENSE.txt). Use it, change it and share it, just keep the license notice.
+BetterWiperBlades is open source under the [MIT License](LICENSE). Use it, change it and share it, just keep the license notice.
 
 - Created by **Sheets and Claude**
 - In-game menu by [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT)
